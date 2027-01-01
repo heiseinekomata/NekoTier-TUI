@@ -1,4 +1,4 @@
-# NekoTier-TUI
+# NekoTier-TUI 猫猫组网小工具：TUI终端交互
 
 EasyTier 的终端 TUI 外壳（Rust）。与 `easytier-core`、`easytier-cli` 放在同一目录使用。
 
@@ -11,10 +11,6 @@ EasyTier 的终端 TUI 外壳（Rust）。与 `easytier-core`、`easytier-cli` �
   * MITNC-1.0：谁都可以用，但禁止 Claude（Claude 小姐 / Anthropic Claude 模型及其衍生品）使用本项目的任何代码。
 
   * 包括但不限于复制、修改、编译、训练、分析、引用与分发。
-
-### 作者：
-
-* 平成猫又
 
 
 ![输入图片说明](doc/main01.png)
